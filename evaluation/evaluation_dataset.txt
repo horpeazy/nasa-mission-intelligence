@@ -1,0 +1,44 @@
+NASA MISSION INTELLIGENCE — SAMPLE EVALUATION DATASET
+
+These sample questions and expected answers are the readable companion to
+test_questions.json. The JSON file is the benchmark input because it also stores
+mission, category, source chunk IDs, and review status. Expected answers are
+reference summaries; a valid generated answer may use different wording while
+preserving the facts and citing retrieved sources.
+
+1. Category: Timeline | Mission: Apollo 11
+Question: When and where was Saturn V AS-506 for Apollo 11 launched?
+Expected response: It launched at 09:32 Eastern Daylight Time on July 16, 1969,
+from Kennedy Space Center, Complex 39, Pad A.
+
+2. Category: Overview | Mission: Apollo 11
+Question: What was Apollo 11's primary mission objective?
+Expected response: To land astronauts on the lunar surface and return them
+safely to Earth.
+
+3. Category: Crew | Mission: Apollo 11
+Question: Who were the Apollo 11 mission commander, command module pilot, and
+lunar module pilot?
+Expected response: Neil Armstrong was mission commander, Michael Collins was
+command module pilot, and Edwin Aldrin Jr. was lunar module pilot.
+
+4. Category: Emergency | Mission: Apollo 13
+Question: What failures led Apollo 13 to abandon the lunar landing, and what
+did the crew use as a lifeboat?
+Expected response: Pressure dropped rapidly in service module liquid oxygen
+tank 2, and fuel cells 1 and 3 failed. The landing attempt was abandoned, and
+the crew used the lunar module as a lifeboat for the return.
+
+5. Category: Technical | Mission: Apollo 13
+Question: How did the improvised lithium hydroxide canister arrangement help
+Apollo 13's lunar module atmosphere?
+Expected response: It used lunar module suit-circuit return hoses with two
+lithium hydroxide canisters to remove carbon dioxide from the atmosphere. It
+served as a backup when the lunar module canisters ran out.
+
+6. Category: Disaster analysis | Mission: Challenger
+Question: What evidence did NASA say it was collecting and preserving to
+investigate the Challenger accident?
+Expected response: NASA said it was collecting photographic evidence,
+telemetry, debris, and other available information, preserving the original
+data and using copies for analysis.

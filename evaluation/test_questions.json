@@ -1,0 +1,62 @@
+[
+  {
+    "id": "apollo11-launch",
+    "mission": "apollo_11",
+    "category": "timeline",
+    "question": "When and where was Saturn V AS-506 for Apollo 11 launched?",
+    "reference_answer": "It launched at 09:32 Eastern Daylight Time on July 16, 1969, from Kennedy Space Center, Complex 39, Pad A.",
+    "reference_ids": ["apollo_11_19900066485_textract_full_text_chunk_0003", "apollo_11_19900066485_textract_full_text_chunk_0083"],
+    "source": "data_text/apollo11/19900066485_textract_full_text.txt, pages 7 and 31",
+    "status": "reviewed"
+  },
+  {
+    "id": "apollo11-objective",
+    "mission": "apollo_11",
+    "category": "overview",
+    "question": "What was Apollo 11's primary mission objective?",
+    "reference_answer": "To land astronauts on the lunar surface and return them safely to Earth.",
+    "reference_ids": ["apollo_11_19900066485_textract_full_text_chunk_0071", "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_chunk_1048"],
+    "source": "data_text/apollo11/19900066485_textract_full_text.txt, page 29; data_text/apollo11/NASA_NTRS_Archive_19710015566_textract_full_text.txt, page 186",
+    "status": "reviewed"
+  },
+  {
+    "id": "apollo11-crew-roles",
+    "mission": "apollo_11",
+    "category": "crew",
+    "question": "Who were the Apollo 11 mission commander, command module pilot, and lunar module pilot?",
+    "reference_answer": "Neil Armstrong was mission commander, Michael Collins was command module pilot, and Edwin Aldrin Jr. was lunar module pilot.",
+    "reference_ids": ["apollo_11_19900066485_textract_full_text_chunk_0071", "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_chunk_0020", "apollo_11_a11transscript_cm_textract_full_text_chunk_0005", "apollo_11_19900066485_textract_full_text_chunk_0940"],
+    "source": "data_text/apollo11/19900066485_textract_full_text.txt, pages 29 and 257; data_text/apollo11/NASA_NTRS_Archive_19710015566_textract_full_text.txt, page 13; data_text/apollo11/a11transscript_cm_textract_full_text.txt",
+    "status": "reviewed"
+  },
+  {
+    "id": "apollo13-emergency-response",
+    "mission": "apollo_13",
+    "category": "emergency",
+    "question": "What failures led Apollo 13 to abandon the lunar landing, and what did the crew use as a lifeboat?",
+    "reference_answer": "Pressure dropped rapidly in service module liquid oxygen tank 2, and fuel cells 1 and 3 failed. The landing attempt was abandoned, and the crew used the lunar module as a lifeboat for the return.",
+    "reference_ids": ["apollo_13_as13_pao_textract_full_text_chunk_1183", "apollo_13_as13_pao_textract_full_text_chunk_1184"],
+    "source": "data_text/apollo13/AS13_PAO_textract_full_text.txt",
+    "status": "reviewed"
+  },
+  {
+    "id": "apollo13-co2-scrubber",
+    "mission": "apollo_13",
+    "category": "technical",
+    "question": "How did the improvised lithium hydroxide canister arrangement help Apollo 13's lunar module atmosphere?",
+    "reference_answer": "The arrangement used lunar module suit-circuit return hoses with two lithium hydroxide canisters to scrub the atmosphere and remove carbon dioxide. It served as a backup when the lunar module canisters ran out.",
+    "reference_ids": ["apollo_13_as13_pao_textract_full_text_chunk_1913", "apollo_13_as13_pao_textract_full_text_chunk_1914"],
+    "source": "data_text/apollo13/AS13_PAO_textract_full_text.txt, page 524",
+    "status": "reviewed"
+  },
+  {
+    "id": "challenger-investigation-evidence",
+    "mission": "challenger",
+    "category": "disaster_analysis",
+    "question": "What evidence did NASA say it was collecting and preserving to investigate the Challenger accident?",
+    "reference_answer": "NASA said it was collecting photographic evidence, telemetry, debris, and any other available information, preserving the original data and using copies for analysis.",
+    "reference_ids": ["challenger_109-aag_sts-51l_mission_audio_transcript_chunk_0049", "challenger_109-aag_sts-51l_mission_audio_transcript_chunk_0130"],
+    "source": "data_text/challenger/109-AAG_STS-51L_Mission_Audio_transcript.txt",
+    "status": "reviewed"
+  }
+]
